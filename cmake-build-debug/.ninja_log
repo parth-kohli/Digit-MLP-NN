@@ -1,0 +1,7 @@
+# ninja log v6
+46	934	7860571742254699	CMakeFiles/NN.dir/Matrix.cpp.obj	9dd7192e41309640
+65	1194	7860571742610758	CMakeFiles/NN.dir/MLP.cpp.obj	94518055c55471ac
+1195	1368	7860571753739280	NN.exe	7cb49faa8e5c8762
+31	893	7860557756751500	CMakeFiles/NN.dir/mnist_loader.cpp.obj	2820967ade5fae12
+56	869	7860571742348763	CMakeFiles/NN.dir/Dense.cpp.obj	6520eeaaf9e20121
+35	1157	7860571742139359	CMakeFiles/NN.dir/main.cpp.obj	d6896a6c7abfaf8a
